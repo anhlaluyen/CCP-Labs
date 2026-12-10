@@ -1,4 +1,4 @@
-C++ Programming Labs
+# C++ Programming Labs
 
 A collection of C++ practice exercises I completed to strengthen my programming fundamentals and problem-solving skills.
 
@@ -16,11 +16,17 @@ A collection of C++ practice exercises I completed to strengthen my programming 
 - Calculates the miles needed to burn the calories.
 - Concepts: user input, integer arithmetic, double, expressions, and formatted output.
 
+### Lab 03 – Month Days & Leap Year Calculator
+- Accepts a month and year using cin.
+- Determines whether the entered year is a leap year.
+- Calculates the correct number of days in each month, including February.
+- Handles invalid month and non-positive year inputs.
+- Concepts: if, else if, else, nested conditions, logical operators (&&, ||), modulo operator (%), and input validation.
+
 ## Tools
 - C++
 - Visual Studio 2022
 
 ## Progress
-- Completed: 2 of 11 labs
+- Completed: 3 of 11 labs
 - Goal: strengthen C++ fundamentals and prepare for object-oriented programming.
-  
