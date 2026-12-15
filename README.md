@@ -32,10 +32,31 @@ A collection of C++ practice exercises I completed to strengthen my programming 
 - Uses a do-while loop to allow users to run multiple commands.
 - Concepts: for loops, while loops, do-while loops, input validation, logical operators, and variable scope.
 
+### Lab 04 2.0 – Sales Bar Chart
+- Accepts daily sales figures for five stores using cin.
+- Stores sales figures in a one-dimensional array.
+- Uses a for loop to process each store's sales.
+- Calculates the number of asterisks based on sales amounts.
+- Uses nested for loops to display a bar chart.
+- Each asterisk represents $100 in sales.
+- Concepts: arrays, for loops, nested loops, integer division, and array indexing.
+
+### Lab 05 – Population Bar Chart
+- Reads population data from People.txt using ifstream.
+- Checks whether the input file opens successfully.
+- Processes population figures from 1900 to 2000 at 20-year intervals.
+- Calculates the number of asterisks representing population growth.
+- Uses nested for loops to display a population bar chart.
+- Each asterisk represents 1,000 people.
+- Closes the input file after processing.
+- Concepts: file handling, ifstream, for loops, nested loops, integer division, and input file streams.
+
 ## Tools
 - C++
 - Visual Studio 2022
+- OnlineGDB
 
 ## Progress
-- Completed: 4 of 11 labs
+- Completed: 5 of 11 labs
+- Additional practice: Lab 04 Robot Movement Tracker
 - Goal: strengthen C++ fundamentals and prepare for object-oriented programming.
