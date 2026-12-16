@@ -45,11 +45,27 @@ A collection of C++ practice exercises I completed to strengthen my programming 
 - Reads population data from People.txt using ifstream.
 - Checks whether the input file opens successfully.
 - Processes population figures from 1900 to 2000 at 20-year intervals.
-- Calculates the number of asterisks representing population growth.
 - Uses nested for loops to display a population bar chart.
 - Each asterisk represents 1,000 people.
 - Closes the input file after processing.
-- Concepts: file handling, ifstream, for loops, nested loops, integer division, and input file streams.
+- Concepts: file handling, ifstream, for loops, nested loops, and integer division.
+
+**Important Note:**
+- This program requires the People.txt input file.
+- Download both the C++ source file and People.txt.
+- Place People.txt in the program's working directory.
+
+## Current Lab
+
+### Lab 06 – Number to English Words
+- Accepts positive integers between 1 and 999.
+- Converts numbers into their English word representations.
+- Uses four functions to handle digits, teens, tens, and complete numbers.
+- Uses conditional statements to select the correct English words.
+- Uses loops to validate input and allow repeated conversions.
+- Allows the user to enter 0 to exit the program.
+- Concepts: function declarations, function definitions, function calls, parameters, return values, strings, and input validation.
+- Status: Code drafted, pending final review.
 
 ## Tools
 - C++
@@ -58,5 +74,5 @@ A collection of C++ practice exercises I completed to strengthen my programming 
 
 ## Progress
 - Completed: 5 of 11 labs
-- Additional practice: Lab 04 Robot Movement Tracker
+- Lab 06: 4 of 4 functions drafted
 - Goal: strengthen C++ fundamentals and prepare for object-oriented programming.
